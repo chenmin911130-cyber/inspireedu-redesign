@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晴朗留学移民 Inspire Education and Immigration｜奥克兰 IAA 持牌顾问 · ENZ 认证留学机构</title>
+<meta name="description" content="新西兰留学与签证移民一对一咨询评估。IAA 持牌移民顾问，ENZ Recognised Agency，2016 年创立，办公室位于 Auckland CBD。微信免费咨询。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1239a6;
+  --blue-2:#1d4ed8;
+  --navy:#0a1d55;
+  --navy-2:#071440;
+  --amber:#ffb703;
+  --amber-d:#f59e0b;
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --green:#15803d;
+  --red:#dc2626;
+  --radius:16px;
+  --shadow:0 10px 30px -12px rgba(10,29,85,.25);
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --num:"Inter","Noto Sans SC",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;padding-bottom:0}
+body.has-bar{padding-bottom:76px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.num{font-family:var(--num);font-feature-settings:"tnum" 1}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:900;text-decoration:none;border-radius:12px;padding:16px 26px;font-size:17px;line-height:1.2;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--amber);color:var(--navy-2);box-shadow:0 8px 0 -2px #c98a00,0 14px 30px -10px rgba(255,183,3,.7)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffc233}
+.btn-primary:active{transform:translateY(1px);box-shadow:0 4px 0 -2px #c98a00}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--blue)}
+.btn-outline{background:#fff;color:var(--blue);border-color:var(--blue)}
+.btn-outline:hover{background:var(--blue);color:#fff}
+.btn-sm{padding:10px 16px;font-size:15px;border-radius:10px}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:20px;height:70px}
+.logo img{height:44px;width:auto}
+.nav{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:700}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--blue)}
+.hdr-tel{font-family:var(--num);font-weight:800;text-decoration:none;color:var(--navy);display:flex;align-items:center;gap:6px;font-size:15px}
+.hdr-tel svg{width:18px;height:18px;color:var(--blue)}
+
+/* Hero */
+.hero{position:relative;background:radial-gradient(1200px 500px at 85% -10%,#2f63e6 0%,transparent 60%),linear-gradient(160deg,var(--blue) 0%,var(--navy) 60%,var(--navy-2) 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.5px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;padding:64px 0 56px;align-items:center}
+.callout{display:inline-flex;align-items:center;gap:8px;background:rgba(255,183,3,.15);border:1px solid rgba(255,183,3,.5);color:var(--amber);padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:22px}
+.callout i{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(255,183,3,.25)}
+.hero h1{font-weight:900;font-size:clamp(30px,4.4vw,52px);line-height:1.22;letter-spacing:-.01em}
+.hero h1 mark{background:none;color:var(--amber);position:relative;white-space:nowrap}
+.hero h1 mark::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.18em;background:rgba(255,183,3,.35);border-radius:4px;z-index:-1}
+.hero .lead{margin-top:20px;font-size:clamp(16px,1.6vw,19px);color:#dbe6ff;max-width:640px}
+.hero .lead b{color:#fff}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-meta{margin-top:16px;font-size:14px;color:#b8c8f5;display:flex;gap:6px;align-items:center}
+.hero-meta svg{width:16px;height:16px}
+.quick{margin-top:30px}
+.quick p{font-size:14px;font-weight:700;color:#b8c8f5;margin-bottom:10px}
+.quick-list{display:flex;flex-wrap:wrap;gap:8px}
+.quick-list a{font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;transition:background .15s}
+.quick-list a:hover{background:#fff;color:var(--navy)}
+
+.offer{background:#fff;color:var(--ink);border-radius:20px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);position:relative}
+.offer::before{content:"FREE";position:absolute;top:-14px;right:22px;background:var(--amber);color:var(--navy-2);font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.12em;padding:6px 12px;border-radius:8px}
+.offer h2{font-size:21px;font-weight:900;line-height:1.35}
+.offer h2 span{color:var(--blue)}
+.offer .sub{color:var(--muted);font-size:14px;margin-top:4px}
+.checks{list-style:none;margin-top:18px;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:15px;line-height:1.55;color:var(--ink-2)}
+.checks li b{color:var(--ink)}
+.ck{width:24px;height:24px;border-radius:50%;background:#dcfce7;color:var(--green);display:grid;place-items:center}
+.ck svg{width:14px;height:14px}
+.offer .btn{width:100%;margin-top:22px}
+.offer .tel-line{text-align:center;margin-top:12px;font-size:14px;color:var(--muted)}
+.offer .tel-line a{font-family:var(--num);font-weight:800;color:var(--navy);text-decoration:none}
+
+/* Trust strip */
+.trust{background:var(--navy-2);color:#fff;border-top:1px solid rgba(255,255,255,.08)}
+.trust .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:0}
+.trust-item{display:flex;gap:14px;align-items:flex-start;padding:22px 20px;border-left:1px solid rgba(255,255,255,.1)}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-ic{flex:none;width:40px;height:40px;border-radius:10px;background:rgba(255,183,3,.14);color:var(--amber);display:grid;place-items:center}
+.trust-ic svg{width:22px;height:22px}
+.trust-item strong{display:block;font-size:15px;font-weight:900}
+.trust-item small{display:block;font-size:12.5px;color:#a9b8e3;line-height:1.55;margin-top:2px}
+.trust-item small .num{color:#fff;font-weight:600}
+
+/* Sections */
+section{padding:88px 0}
+.sec-head{max-width:760px;margin-bottom:44px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{display:inline-block;font-family:var(--num);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.kicker::before{content:"";display:inline-block;width:22px;height:3px;background:var(--amber);vertical-align:middle;margin-right:10px;border-radius:2px}
+h2.t{font-size:clamp(26px,3.2vw,40px);font-weight:900;line-height:1.28;letter-spacing:-.01em}
+h2.t em{font-style:normal;color:var(--blue)}
+.sec-head p{margin-top:14px;color:var(--ink-2);font-size:17px}
+
+/* Pain */
+.pain{background:#fff}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pain-card{border:2px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff;position:relative;transition:border-color .15s,transform .15s}
+.pain-card:hover{border-color:#fca5a5;transform:translateY(-2px)}
+.pain-card .x{width:34px;height:34px;border-radius:10px;background:#fee2e2;color:var(--red);display:grid;place-items:center;margin-bottom:14px}
+.pain-card .x svg{width:18px;height:18px}
+.pain-card h3{font-size:18px;font-weight:900;line-height:1.4}
+.pain-card p{color:var(--ink-2);font-size:15px;margin-top:6px}
+.pain-verdict{margin-top:30px;background:linear-gradient(90deg,#fff7e0,#fffbeb);border:2px dashed var(--amber-d);border-radius:var(--radius);padding:24px 28px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pain-verdict p{font-size:18px;font-weight:700;max-width:720px}
+.pain-verdict p b{color:var(--blue);font-weight:900}
+
+.compare{margin-top:56px;overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+.compare table{width:100%;border-collapse:collapse;min-width:680px}
+.compare th,.compare td{padding:16px 20px;text-align:left;vertical-align:top;font-size:15px;border-bottom:1px solid var(--line)}
+.compare thead th{font-size:16px;font-weight:900;background:#f8fafc}
+.compare thead th.us{background:var(--blue);color:#fff}
+.compare tbody th{font-weight:900;color:var(--ink);width:18%;background:#f8fafc}
+.compare td.them{color:var(--muted)}
+.compare td.us{background:#eef4ff;color:var(--ink);font-weight:500}
+.compare td.them::before{content:"✕ ";color:var(--red);font-weight:900}
+.compare td.us::before{content:"✓ ";color:var(--green);font-weight:900}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+
+/* Programs */
+.programs{background:var(--bg)}
+.prog-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.prog{grid-column:span 2;background:#fff;border-radius:var(--radius);padding:28px;border-top:5px solid var(--blue);box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;scroll-margin-top:90px;transition:box-shadow .15s,transform .15s}
+.prog:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.prog.wide{grid-column:span 3}
+.prog.imm{border-top-color:var(--amber-d)}
+.prog-tag{font-family:var(--num);font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.prog h3{font-size:22px;font-weight:900;margin-top:4px}
+.prog .benefit{margin-top:12px;font-size:16px;font-weight:700;color:var(--blue);line-height:1.5}
+.prog.imm .benefit{color:#b45309}
+.prog ul{list-style:none;margin-top:14px;display:grid;gap:8px;flex:1}
+.prog li{font-size:14.5px;color:var(--ink-2);padding-left:22px;position:relative;line-height:1.55}
+.prog li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chips span{font-size:12px;font-weight:600;background:#f1f5f9;color:var(--ink-2);padding:4px 10px;border-radius:999px;font-family:var(--num)}
+.prog-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.prog-links a{font-size:14.5px;font-weight:900;color:var(--blue);text-decoration:none}
+.prog-links a:hover{text-decoration:underline}
+.prog.imm .prog-links a{color:#b45309}
+.imm-note{margin-top:14px;font-size:12.5px;color:var(--muted);background:#fffbeb;border-radius:8px;padding:8px 12px}
+
+/* Why */
+.why{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.why::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,183,3,.07)}
+.why .kicker{color:var(--amber)}
+.why h2.t em{color:var(--amber)}
+.why .sec-head p{color:#c7d4f7}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:1}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:26px}
+.why-card .n{font-family:var(--num);font-weight:900;font-size:13px;color:var(--amber);letter-spacing:.1em}
+.why-card h3{font-size:19px;font-weight:900;margin-top:8px;line-height:1.4}
+.why-card p{font-size:15px;color:#c7d4f7;margin-top:8px}
+.why-card p .num{color:#fff;font-weight:700}
+
+/* Steps */
+.steps{background:#fff}
+.step-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+.step{padding:0 22px 0 0;position:relative}
+.step-dot{width:64px;height:64px;border-radius:18px;background:var(--blue);color:#fff;font-family:var(--num);font-weight:900;font-size:24px;display:grid;place-items:center;position:relative;z-index:1;box-shadow:0 10px 24px -8px rgba(18,57,166,.6)}
+.step:last-child .step-dot{background:var(--amber);color:var(--navy-2);box-shadow:0 10px 24px -8px rgba(245,158,11,.7)}
+.step::before{content:"";position:absolute;top:31px;left:64px;right:0;height:3px;background:repeating-linear-gradient(90deg,#c7d2fe 0 8px,transparent 8px 14px)}
+.step:last-child::before{display:none}
+.step h3{font-size:20px;font-weight:900;margin-top:20px}
+.step .who{font-size:13px;font-weight:700;color:var(--blue);margin-top:2px}
+.step p{font-size:15px;color:var(--ink-2);margin-top:8px}
+.steps-cta{margin-top:48px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* Facts */
+.facts{background:var(--bg)}
+.facts-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.fact-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.fact-card header{background:var(--blue);color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.fact-card header h3{font-size:19px;font-weight:900}
+.fact-card header a{font-size:13px;font-weight:700;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.5);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.fact-card header a:hover{background:#fff;color:var(--blue)}
+.fact-table{width:100%;border-collapse:collapse}
+.fact-table th,.fact-table td{padding:13px 24px;border-bottom:1px solid var(--line);font-size:15px;text-align:left;vertical-align:top}
+.fact-table th{width:34%;color:var(--muted);font-weight:700;font-size:14px}
+.fact-table td{font-weight:500}
+.fact-table td strong{font-family:var(--num);font-weight:900;color:var(--blue);font-size:17px}
+.fact-table tr:last-child th,.fact-table tr:last-child td{border-bottom:0}
+.fact-sub{padding:12px 24px 0;font-weight:900;font-size:14px;color:var(--ink)}
+.fee{display:grid;gap:10px;padding:14px 24px 6px}
+.fee-row{display:grid;grid-template-columns:120px 1fr auto;gap:12px;align-items:center;font-size:14px}
+.fee-bar{height:10px;background:#eef2ff;border-radius:6px;position:relative;overflow:hidden}
+.fee-bar i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--blue-2),var(--blue));border-radius:6px}
+.fee-row .num{font-weight:800;color:var(--navy);white-space:nowrap}
+.fact-note{font-size:12.5px;color:var(--muted);padding:10px 24px 20px}
+.fact-takeaway{margin:0 24px 22px;background:#fffbeb;border-left:4px solid var(--amber-d);padding:12px 16px;border-radius:0 10px 10px 0;font-size:14.5px;font-weight:500}
+
+.news{margin-top:28px;background:#fff;border-radius:var(--radius);display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.news-feat{position:relative;display:block;text-decoration:none;color:#fff;background:var(--navy)}
+.news-feat img{width:100%;height:100%;aspect-ratio:1280/544;object-fit:cover;opacity:.55}
+.news-feat div{position:absolute;inset:auto 0 0 0;padding:24px;background:linear-gradient(0deg,rgba(7,20,64,.95),transparent)}
+.news-feat span{display:inline-block;font-size:12px;font-weight:900;background:var(--amber);color:var(--navy-2);padding:3px 10px;border-radius:6px}
+.news-feat h3{font-size:19px;font-weight:900;line-height:1.45;margin-top:10px}
+.news-list{padding:22px 28px}
+.news-list h3{font-size:16px;font-weight:900;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.news-list h3 a{font-size:13px;color:var(--blue);text-decoration:none}
+.news-list ul{list-style:none}
+.news-list li a{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px;font-weight:500;color:var(--ink-2);line-height:1.5}
+.news-list li:last-child a{border-bottom:0}
+.news-list li a::before{content:"→";color:var(--blue);font-weight:900;flex:none}
+.news-list li a:hover{color:var(--blue)}
+
+/* Team */
+.team{background:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.member{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .15s}
+.member:hover{box-shadow:var(--shadow)}
+.member figure{background:#f1f5f9;aspect-ratio:9/5}
+.member img{width:100%;height:100%;aspect-ratio:9/5;object-fit:contain}
+.member-info{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;flex-wrap:wrap}
+.member-info h3{font-size:17px;font-weight:900;font-family:var(--num)}
+.member-info h3 small{font-family:var(--sans);font-size:13px;font-weight:700;color:var(--muted);margin-left:8px}
+.lic{display:inline-block;font-size:11.5px;font-weight:800;background:#eef4ff;color:var(--blue);padding:2px 8px;border-radius:6px;margin-top:4px;font-family:var(--num)}
+.member-info .btn{font-family:var(--num)}
+.member-cta{border:2px dashed var(--blue);background:#eef4ff;justify-content:center;align-items:flex-start;padding:32px}
+.member-cta h3{font-size:22px;font-weight:900;line-height:1.4}
+.member-cta p{color:var(--ink-2);margin-top:8px;font-size:15px}
+.member-cta .btn{margin-top:18px}
+.team-note{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
+
+/* FAQ */
+.faq{background:var(--bg)}
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.4fr;gap:48px;align-items:start}
+.faq-side{position:sticky;top:100px}
+.faq-side .box{margin-top:26px;background:#fff;border-radius:var(--radius);padding:24px;box-shadow:0 1px 0 var(--line)}
+.faq-side .box p{font-weight:700}
+.faq-side .box .btn{width:100%;margin-top:14px}
+.faq details{background:#fff;border-radius:14px;margin-bottom:12px;border:1px solid var(--line);overflow:hidden}
+.faq details[open]{border-color:var(--blue);box-shadow:0 8px 24px -14px rgba(18,57,166,.45)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 60px 20px 22px;font-size:17px;font-weight:900;position:relative;line-height:1.45}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:#eef4ff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231239a6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--amber)}
+.faq summary:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.faq .ans{padding:0 22px 22px;color:var(--ink-2);font-size:15.5px}
+.faq .ans p+p{margin-top:8px}
+.faq .ans a{color:var(--blue);font-weight:700}
+
+/* Final CTA */
+.final{background:linear-gradient(135deg,var(--blue) 0%,var(--navy) 70%);color:#fff;padding:80px 0}
+.final-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:center}
+.final h2{font-size:clamp(28px,3.6vw,44px);font-weight:900;line-height:1.25}
+.final h2 span{color:var(--amber)}
+.final .lead{margin-top:14px;color:#c7d4f7;font-size:17px;max-width:600px}
+.final-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.final-info{margin-top:30px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:620px}
+.info-item{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#dbe6ff}
+.info-item svg{width:20px;height:20px;flex:none;color:var(--amber);margin-top:3px}
+.info-item b{display:block;color:#fff;font-size:15px}
+.qr-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px;text-align:center;max-width:340px;justify-self:end;width:100%}
+.qr-card img{width:200px;height:200px;aspect-ratio:1/1;margin:0 auto;border-radius:10px}
+.qr-card h3{font-size:18px;font-weight:900;margin-top:14px}
+.qr-card p{font-size:13.5px;color:var(--muted);margin-top:4px}
+.qr-card a{display:inline-block;margin-top:12px;font-size:14px;font-weight:900;color:var(--blue);text-decoration:none}
+.qr-card a:hover{text-decoration:underline}
+
+/* Footer */
+.ftr{background:#050e2e;color:#94a3c8;padding:44px 0 34px;font-size:14px}
+.ftr-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+.ftr h4{color:#fff;font-size:15px;font-weight:900;margin-bottom:10px}
+.ftr ul{list-style:none;display:grid;gap:6px}
+.ftr a{text-decoration:none;color:#94a3c8}
+.ftr a:hover{color:#fff}
+.ftr .brand-name{color:#fff;font-size:18px;font-weight:900}
+.ftr .slogan{color:var(--amber);font-weight:700;margin-top:2px}
+.ftr-legal{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:grid;gap:8px;font-size:12.5px;line-height:1.7}
+.concept{display:inline-block;margin-top:6px;font-size:12px;color:#cbd5f0;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:3px 12px;justify-self:start}
+
+/* Sticky CTA bar */
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--navy-2);color:#fff;border-top:3px solid var(--amber);transform:translateY(110%);transition:transform .25s ease;box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+.stickybar.show{transform:none}
+.stickybar .wrap{display:flex;align-items:center;gap:14px;height:72px}
+.stickybar .txt{flex:1;min-width:0}
+.stickybar .txt b{display:block;font-size:16px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stickybar .txt small{color:#a9b8e3;font-size:12.5px}
+.stickybar .btn{padding:12px 20px;font-size:15.5px}
+
+/* Responsive */
+@media (max-width:1040px){
+  .nav{display:none}
+  .hdr-tel{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding:48px 0}
+  .offer{max-width:560px}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .trust-item{border-left:0;padding:16px 0;border-top:1px solid rgba(255,255,255,.1)}
+  .trust-item:nth-child(-n+2){border-top:0}
+  .pain-grid,.why-grid{grid-template-columns:1fr 1fr}
+  .prog,.prog.wide{grid-column:span 3}
+  .step-row{grid-template-columns:1fr 1fr;row-gap:40px}
+  .step:nth-child(2)::before{display:none}
+  .facts-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .faq-wrap{grid-template-columns:1fr;gap:28px}
+  .faq-side{position:static}
+  .final-grid{grid-template-columns:1fr}
+  .qr-card{justify-self:start}
+  .ftr-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  section{padding:64px 0}
+  .wrap{width:min(1180px,100% - 32px)}
+  .hdr .wrap{height:62px;gap:12px}
+  .logo img{height:36px}
+  .hdr-tel span{display:none}
+  .hdr .btn-sm{padding:9px 12px;font-size:14px}
+  .hero-cta .btn{flex:1 1 100%}
+  .trust .wrap{grid-template-columns:1fr}
+  .trust-item:nth-child(2){border-top:1px solid rgba(255,255,255,.1)}
+  .pain-grid,.why-grid{grid-template-columns:1fr}
+  .prog,.prog.wide{grid-column:1/-1}
+  .step-row{grid-template-columns:1fr}
+  .step::before{display:none}
+  .step{padding:0;display:grid;grid-template-columns:64px 1fr;column-gap:18px}
+  .step h3{margin-top:4px}
+  .step .step-dot{grid-row:span 3}
+  .team-grid{grid-template-columns:1fr}
+  .fee-row{grid-template-columns:96px 1fr auto;font-size:13px}
+  .fact-table th,.fact-table td{padding:12px 16px}
+  .fact-table th{width:38%}
+  .final-info{grid-template-columns:1fr}
+  .final-cta .btn{flex:1 1 100%}
+  .ftr-top{grid-template-columns:1fr}
+  .stickybar .wrap{height:68px;gap:10px}
+  .stickybar .txt{display:none}
+  .stickybar .btn{flex:1;padding:12px 10px;font-size:15px}
+  body.has-bar{padding-bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body class="has-bar">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M8.5 4C4.9 4 2 6.4 2 9.4c0 1.7.9 3.2 2.4 4.2L4 16l2.6-1.4c.6.2 1.3.3 1.9.3h.4a5 5 0 0 1-.2-1.4c0-3 2.9-5.4 6.5-5.4h.3C15 5.6 12 4 8.5 4zm7 5.2c-3.1 0-5.6 2-5.6 4.6s2.5 4.6 5.6 4.6c.6 0 1.1-.1 1.7-.2L19.5 20l-.4-2.1c1.4-.9 2.3-2.2 2.3-3.7 0-2.6-2.6-5-5.9-5z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-form" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9h8M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="https://www.inspireedu.co.nz/" aria-label="晴朗留学移民 首页">
+      <img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/01/logo_small2.jpg" width="260" height="95" alt="晴朗留学移民 Inspire Education and Immigration 标志">
+    </a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#programs">留学项目</a>
+      <a href="#prog-imm">签证移民</a>
+      <a href="#how">服务流程</a>
+      <a href="#team">顾问团队</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="hdr-tel" href="tel:+6496006116"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>09 600 6116</span></a>
+    <a class="btn btn-primary btn-sm" href="https://www.inspireedu.co.nz/contact/">微信免费咨询</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="callout"><i></i>致正在规划新西兰留学 / 签证移民的家长和学生</div>
+      <h1>信息太杂、政策常变、<br>隔着时差没人能问？<br>别让一次<mark>选错学校</mark>，<br>白白搭上学费和时间。</h1>
+      <p class="lead">晴朗留学移民是奥克兰本地团队：<b>新西兰移民局 IAA 持牌顾问</b> + <b>ENZ 认证留学机构</b>。从低龄留学到硕士，从学生签证到技术、配偶、父母、投资类移民，<b>一对一评估，量身定制方案</b>，申请完成后，落地新西兰也继续跟进。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/"><svg aria-hidden="true"><use href="#i-chat"/></svg>微信免费咨询</a>
+        <a class="btn btn-ghost" href="tel:+6496006116"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="num">+64 9 600 6116</span></a>
+      </div>
+      <p class="hero-meta"><svg aria-hidden="true"><use href="#i-clock"/></svg>新西兰时间 周一至周五 10AM–6PM 接听</p>
+      <div class="quick">
+        <p>直接看和你相关的：</p>
+        <div class="quick-list">
+          <a href="#prog-k12">孩子读中小学</a>
+          <a href="#prog-lang">语言 / 预科</a>
+          <a href="#prog-uni">本科 / 硕士</a>
+          <a href="#prog-voc">职业院校</a>
+          <a href="#prog-imm">签证与移民</a>
+        </div>
+      </div>
+    </div>
+
+    <aside class="offer" aria-labelledby="offer-title">
+      <h2 id="offer-title">一次免费咨询，<span>先把这 4 件事讲清楚</span></h2>
+      <p class="sub">先听你的情况，再给方向，不按模板推销项目。</p>
+      <ul class="checks">
+        <li><span class="ck"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span><b>走哪条路：</b>中小学、语言、预科、本科、硕士还是职业院校？哪一条更贴合你的背景和目标</span></li>
+        <li><span class="ck"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span><b>签证 / 移民怎么办：</b>由 IAA 持牌移民顾问评估，不靠网上的“听说”</span></li>
+        <li><span class="ck"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span><b>方案怎么定：</b>一对一评估后，留学和移民方案按你的情况定制</span></li>
+        <li><span class="ck"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span><b>落地以后：</b>到了新西兰，团队依然随时待命</span></li>
+      </ul>
+      <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/"><svg aria-hidden="true"><use href="#i-chat"/></svg>预约免费咨询</a>
+      <p class="tel-line">不想填表？直接致电 <a href="tel:+6496006116">09 600 6116</a></p>
+    </aside>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust" role="region" aria-label="资质信息">
+  <div class="wrap">
+    <div class="trust-item">
+      <span class="trust-ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
+      <div><strong>IAA 持牌移民顾问</strong>
+        <small>Yan(Ruth) Zhou <span class="num">201700242</span> · Yifei Pan <span class="num">202100688</span> · He He (Michael) <span class="num">202301070</span></small></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-ic"><svg aria-hidden="true"><use href="#i-cap"/></svg></span>
+      <div><strong>ENZ Recognised Agency</strong><small>新西兰教育局认证留学机构</small></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>
+      <div><strong><span class="num">2016</span> 年创立</strong><small>已协助大量家庭定居新西兰</small></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+      <div><strong>Auckland CBD 实体办公室</strong><small class="num">Level 8, 120 Albert Street, Auckland 1010</small></div>
+    </div>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section class="pain" id="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Sound familiar?</span>
+      <h2 class="t">你是不是也……</h2>
+      <p>规划新西兰留学或移民时，最消耗家庭精力的往往不是申请本身，而是下面这些。</p>
+    </div>
+    <div class="pain-grid">
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>信息越查越乱</h3>
+        <p>论坛帖子、短视频、亲戚朋友的经验，各说各的，也分不清哪条已经过时。</p>
+      </article>
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>政策总在变</h3>
+        <p>学生签证、毕业生工签、技术移民、投资移民，规则一更新，原来的计划就要推倒重来。</p>
+      </article>
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>隔着时差沟通难</h3>
+        <p>人在国内，想问一句话，新西兰那边已经下班，邮件一来一回就是好几天。</p>
+      </article>
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>怕给孩子选错学校</h3>
+        <p>公立还是私立？男校、女校还是混校？从哪个年级入读？一步走错，影响的是好几年。</p>
+      </article>
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>怕课程读错、学费白交</h3>
+        <p>语言课读多少周？先读预科还是直接本科？读多了浪费钱，读少了又不够用。</p>
+      </article>
+      <article class="pain-card">
+        <span class="x"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        <h3>签证下来就没人管了</h3>
+        <p>办完手续就找不到人，到了奥克兰，生活和学习只能自己摸索。</p>
+      </article>
+    </div>
+
+    <div class="pain-verdict">
+      <p>中了 2 条以上？你缺的不是更多资料，而是<b>一次由专业顾问做的一对一评估</b>。</p>
+      <a class="btn btn-dark" href="https://www.inspireedu.co.nz/contact/">微信免费咨询 →</a>
+    </div>
+
+    <div class="compare" role="region" aria-label="自己摸索与晴朗一对一服务对比" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">关键环节</th><th scope="col">自己查资料、自己摸索</th><th scope="col" class="us">交给晴朗一对一跟进</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">信息来源</th><td class="them">二手经验，发布时间和真实性难判断</td><td class="us">奥克兰本地团队，官网持续发布政策解读，例如 2026 技术移民新政、学生签证新规</td></tr>
+          <tr><th scope="row">签证 / 移民</th><td class="them">自己对照规则猜，拿不准也没人可问</td><td class="us">由 IAA 持牌移民顾问评估，牌照号可在 iaa.govt.nz 核实</td></tr>
+          <tr><th scope="row">选校选课</th><td class="them">只看名气或别人的推荐</td><td class="us">ENZ 认证留学机构，一对一评估后定制留学方案</td></tr>
+          <tr><th scope="row">沟通方式</th><td class="them">时差 + 英文邮件，来回耗时</td><td class="us">中文沟通，团队跨时区配合仍在国内的客户</td></tr>
+          <tr><th scope="row">落地之后</th><td class="them">一切从零开始</td><td class="us">抵达新西兰后团队随时待命，案子办完也继续关照</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Programs by audience</span>
+      <h2 class="t">你是谁，<em>就从哪条路开始</em></h2>
+      <p>按人群拆开讲：每条路能帮你解决什么，下一步去哪里看。</p>
+    </div>
+
+    <div class="prog-grid">
+      <article class="prog" id="prog-k12">
+        <span class="prog-tag">K-12 · 低龄 / 中学</span>
+        <h3>小初高留学</h3>
+        <p class="benefit">让孩子在合适的学校起步，提前规划高中 NCEA 到大学的路线。</p>
+        <ul>
+          <li>小学、初中、高中各阶段选校与入读规划</li>
+          <li>新西兰高中 Year 9–13，约 13 岁入读</li>
+          <li>NCEA 从 Year 11 开始，共 3 级，对接大学入学资格</li>
+        </ul>
+        <div class="chips"><span>Western Springs College</span><span>Long Bay College</span><span>Westlake Boys' / Girls'</span><span>Mairangi Bay School</span><span>Murrays Bay Intermediate</span></div>
+        <div class="prog-links">
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/primary-and-secondary-schools/">中小学 →</a>
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/high-school/">高中 →</a>
+        </div>
+      </article>
+
+      <article class="prog" id="prog-lang">
+        <span class="prog-tag">Language · Foundation</span>
+        <h3>语言学校 / 预科</h3>
+        <p class="benefit">语言课周数先算准，不多交也不少读，再衔接预科或大学直通车。</p>
+        <ul>
+          <li>General English 与雅思强化两类课程怎么搭配</li>
+          <li>按英语水平规划语言课周数与有条件录取</li>
+          <li>预科 / 大学直通车，衔接本科</li>
+        </ul>
+        <div class="chips"><span>ACG Foundation</span><span>Taylors College</span><span>NZLC</span><span>AEA</span></div>
+        <div class="prog-links">
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/language-school/">语言学校 →</a>
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/foundation-university-train/">预科 / 大学直通车 →</a>
+        </div>
+      </article>
+
+      <article class="prog" id="prog-uni">
+        <span class="prog-tag">Bachelor · Master</span>
+        <h3>本科 / 硕士</h3>
+        <p class="benefit">专业、院校和毕业后的规划放在一起考虑，学位读得有方向。</p>
+        <ul>
+          <li>绿名单本科、各类硕士留学项目</li>
+          <li>跨专业申请硕士的可行路径</li>
+          <li>国立大学选校与申请</li>
+        </ul>
+        <div class="chips"><span>University of Auckland</span><span>Otago</span><span>Victoria Wellington</span><span>Canterbury</span><span>Waikato</span><span>Massey</span><span>AUT</span><span>Lincoln</span></div>
+        <div class="prog-links">
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-university/">国立大学 →</a>
+          <a href="https://www.inspireedu.co.nz/project-document/">本科 / 硕士项目资料 →</a>
+        </div>
+      </article>
+
+      <article class="prog wide" id="prog-voc">
+        <span class="prog-tag">Vocational</span>
+        <h3>职业院校（私立院校 / 国立理工学院）</h3>
+        <p class="benefit">想尽快学一门实用技能？对比私立院校和国立理工，选出更适合自己的课程。</p>
+        <ul>
+          <li>私立院校、国立理工学院课程对比</li>
+          <li>国际职业院校留学移民项目资料</li>
+          <li>课程选择与后续规划一起评估</li>
+        </ul>
+        <div class="chips"><span>ICL</span><span>NZSE</span><span>Unitec</span><span>NorthTec</span></div>
+        <div class="prog-links">
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/private-colleges/">私立院校 →</a>
+          <a href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-institute-of-technology/">国立理工学院 →</a>
+        </div>
+      </article>
+
+      <article class="prog wide imm" id="prog-imm">
+        <span class="prog-tag">Visa &amp; Immigration</span>
+        <h3>签证与移民类别</h3>
+        <p class="benefit">先弄清自己适合哪一类，再决定怎么走，由 IAA 持牌顾问一对一评估。</p>
+        <ul>
+          <li>工作类：AEWV、工作移民（WTR）、技术移民（SMC，绿名单，6 分制）</li>
+          <li>家庭类：配偶担保、父母团聚 / 父母退休移民</li>
+          <li>投资创业类：100 万父母投资移民、500 / 1000 万 AIP 投资移民、创业移民</li>
+          <li>疑难签证特批、投资咨询与创业指导</li>
+        </ul>
+        <div class="prog-links">
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/skilled-migration-smc/">技术移民 →</a>
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/immigration-wtr/">工作移民 →</a>
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/spouses-sponsored-migration/">配偶担保 →</a>
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/parents-retired-migrants/">父母退休 →</a>
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/business-immigration/">创业移民 →</a>
+          <a href="https://www.inspireedu.co.nz/new-zealand-immigration/investment-immigration/">投资移民 →</a>
+        </div>
+        <p class="imm-note">本页仅作服务介绍，不构成个人移民或签证建议。你是否符合条件，请向 IAA 持牌顾问咨询。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Why Inspire</span>
+      <h2 class="t">为什么选晴朗：<em>每一条都可以核实</em></h2>
+      <p>没有夸大的数字，也不做结果承诺，只讲我们是谁、能为你做什么。</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="n">01 · 持牌</span><h3>3 位 IAA 持牌移民顾问</h3><p>牌照号 <span class="num">201700242</span>、<span class="num">202100688</span>、<span class="num">202301070</span>，受新西兰移民顾问管理局（IAA）监管。</p></div>
+      <div class="why-card"><span class="n">02 · 认证</span><h3>ENZ Recognised Agency</h3><p>新西兰教育局认证的留学机构，覆盖小初高、预科、本科、硕士。</p></div>
+      <div class="why-card"><span class="n">03 · 一站式</span><h3>留学 + 签证移民同一个团队</h3><p>国际教育咨询、各类签证与移民、疑难签证特批、投资咨询和创业指导。</p></div>
+      <div class="why-card"><span class="n">04 · 定制</span><h3>一对一咨询评估，量身定制</h3><p>每个家庭的方案都单独做，不套模板，不硬推项目。</p></div>
+      <div class="why-card"><span class="n">05 · 跨时区</span><h3>你在国内，我们配合你的时间</h3><p>团队跨时区配合仍在国内的客户；抵达新西兰后，团队随时待命。</p></div>
+      <div class="why-card"><span class="n">06 · 长期</span><h3>自 <span class="num">2016</span> 年起扎根奥克兰</h3><p>团队成员均有海外高等教育背景；案子办完也会继续关照，“作为您忠实的朋友”。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="steps" id="how">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">How it works</span>
+      <h2 class="t">4 步，从“没头绪”到<em>安心落地</em></h2>
+    </div>
+    <div class="step-row">
+      <div class="step">
+        <div class="step-dot">01</div>
+        <h3>免费咨询</h3>
+        <p class="who">微信 · 电话 · 官网留言</p>
+        <p>说说你的情况和顾虑，先把问题摆出来。</p>
+      </div>
+      <div class="step">
+        <div class="step-dot">02</div>
+        <h3>一对一评估</h3>
+        <p class="who">留学顾问 / IAA 持牌移民顾问</p>
+        <p>结合学历、语言、家庭情况和目标，评估可行的路径。</p>
+      </div>
+      <div class="step">
+        <div class="step-dot">03</div>
+        <h3>定制方案</h3>
+        <p class="who">留学 + 签证移民统筹</p>
+        <p>量身定制留学及移民方案：学校、课程、签证类别，一起规划。</p>
+      </div>
+      <div class="step">
+        <div class="step-dot">04</div>
+        <h3>申请与落地跟进</h3>
+        <p class="who">全程陪伴</p>
+        <p>协助办理申请与签证；抵达新西兰后团队继续待命跟进。</p>
+      </div>
+    </div>
+    <div class="steps-cta">
+      <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/"><svg aria-hidden="true"><use href="#i-chat"/></svg>从第 1 步开始：微信免费咨询</a>
+      <a class="btn btn-outline" href="https://www.inspireedu.co.nz/about-us/">了解晴朗团队</a>
+    </div>
+  </div>
+</section>
+
+<!-- FACTS / PROOF OF EXPERTISE -->
+<section class="facts" id="facts">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Know before you go</span>
+      <h2 class="t">咨询前先看：<em>这些细节决定你花多少钱和时间</em></h2>
+      <p>以下内容摘自晴朗官网的留学指南，咨询时顾问会结合你的情况具体分析。</p>
+    </div>
+
+    <div class="facts-grid">
+      <article class="fact-card">
+        <header><h3>语言课怎么读才不浪费</h3><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/language-school/">完整指南 →</a></header>
+        <table class="fact-table">
+          <tbody>
+            <tr><th scope="row">谁需要读</th><td>几乎每位新到的国际学生都从语言课开始</td></tr>
+            <tr><th scope="row">两类课程</th><td>General English（综合英语）与雅思强化</td></tr>
+            <tr><th scope="row">常见搭配</th><td>先读 <strong>2–3</strong> 周 General English，再转雅思课程</td></tr>
+            <tr><th scope="row">签证要求</th><td>语言课至少 <strong>12</strong> 周</td></tr>
+            <tr><th scope="row">英语较好</th><td>可申请 <strong>20</strong> 周语言课 + 有条件录取</td></tr>
+            <tr><th scope="row">英语较弱</th><td>申请周数建议不超过 <strong>40</strong> 周</td></tr>
+            <tr><th scope="row">选校看什么</th><td>老师质量、同学质量</td></tr>
+          </tbody>
+        </table>
+        <p class="fact-sub">官网指南引用的每周学费区间（NZD）</p>
+        <div class="fee" aria-label="语言学校每周学费区间">
+          <div class="fee-row"><span>国立高等院校</span><span class="fee-bar"><i style="left:58%;right:0"></i></span><span class="num">$350–420</span></div>
+          <div class="fee-row"><span>中大型私立</span><span class="fee-bar"><i style="left:47%;right:18%"></i></span><span class="num">$330–390</span></div>
+          <div class="fee-row"><span>小型私立</span><span class="fee-bar"><i style="left:0;right:52%"></i></span><span class="num">约 $250–280</span></div>
+        </div>
+        <p class="fact-note">以上为官网指南引用的参考区间，实际费用以学校最新报价为准。</p>
+        <p class="fact-takeaway">读几周、读哪所学校、要不要拿有条件录取，咨询时顾问按你的英语水平帮你算清楚。</p>
+      </article>
+
+      <article class="fact-card">
+        <header><h3>新西兰高中一图看懂</h3><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/high-school/">完整指南 →</a></header>
+        <table class="fact-table">
+          <tbody>
+            <tr><th scope="row">学制</th><td>Year 9 – Year 13，共 <strong>5</strong> 年</td></tr>
+            <tr><th scope="row">入读年龄</th><td>约 <strong>13</strong> 岁进入 Year 9</td></tr>
+            <tr><th scope="row">NCEA</th><td>从 Year 11 开始，共 <strong>3</strong> 级</td></tr>
+            <tr><th scope="row">升学</th><td>NCEA 对接大学入学资格（University Entrance）</td></tr>
+            <tr><th scope="row">学期</th><td>每年 <strong>4</strong> 个学期，1 月底至 12 月中</td></tr>
+            <tr><th scope="row">在校时间</th><td>约 <strong>9:00</strong> – <strong>15:00 / 15:30</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="fact-takeaway">几年级入读、读哪所学校，会直接影响 NCEA 和升学时间线，适合尽早规划。</p>
+        <p class="fact-sub">也可以先读这些项目资料</p>
+        <table class="fact-table">
+          <tbody>
+            <tr><th scope="row">中小学</th><td><a href="https://www.inspireedu.co.nz/project-document/" style="color:var(--blue);font-weight:700">国际中小学留学项目 →</a></td></tr>
+            <tr><th scope="row">职业院校</th><td><a href="https://www.inspireedu.co.nz/project-document/" style="color:var(--blue);font-weight:700">国际职业院校留学移民项目 →</a></td></tr>
+            <tr><th scope="row">本科 / 硕士</th><td><a href="https://www.inspireedu.co.nz/project-document/" style="color:var(--blue);font-weight:700">国际本科 / 硕士留学移民项目 →</a></td></tr>
+          </tbody>
+        </table>
+      </article>
+    </div>
+
+    <div class="news">
+      <a class="news-feat" href="https://www.inspireedu.co.nz/new-regulations-on-student-visas-for-new-zealand/">
+        <img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/0-2fffcd07.jpg" width="1280" height="544" alt="新西兰学生签证新规资讯配图" loading="lazy">
+        <div><span>最新资讯</span><h3>新西兰学生签证新规｜研究型硕士工作限每周 25 小时，毕业后缓冲期延长至 2 个月</h3></div>
+      </a>
+      <div class="news-list">
+        <h3>政策一直在变，我们一直在跟 <a href="https://www.inspireedu.co.nz/blog/">全部资讯 →</a></h3>
+        <ul>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-skilled-migration-new-policy-from-august-2026/">2026 新西兰技术移民新政（8 月起）</a></li>
+          <li><a href="https://www.inspireedu.co.nz/renewal-of-graduate-work-permits-for-the-class-of-2026-and-new-aip-investment-migration-options/">2026 毕业生工签更新及 AIP 投资移民新选项</a></li>
+          <li><a href="https://www.inspireedu.co.nz/summary-of-scholarships-at-eight-new-zealand-universities-for-2027/">2027 新西兰八大奖学金汇总！最高可达 5 万纽币！</a></li>
+          <li><a href="https://www.inspireedu.co.nz/australia-has-made-major-changes-to-its-immigration-policies-what-does-this-mean-for-you-if-youve-chosen-new-zealand/">澳洲大改移民政策，对选择新西兰的你意味着什么？</a></li>
+          <li><a href="https://www.inspireedu.co.nz/applying-for-a-masters-degree-in-a-different-subject-area-from-your-undergraduate-degree-in-new-zealand/">在新西兰跨本科专业申请硕士</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Talk to a real person</span>
+      <h2 class="t">直接找顾问：<em>电话、微信都写在这里</em></h2>
+      <p>每张名片上都有顾问本人的微信二维码，扫码就能加，也可以直接打电话。</p>
+    </div>
+    <div class="team-grid">
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2022/06/Ruth-Zhou.jpg" width="900" height="500" alt="Ruth Zhou 移民顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Ruth Zhou<small>移民顾问</small></h3><span class="lic">IAA 持牌 · Yan(Ruth) Zhou 201700242</span></div>
+          <a class="btn btn-outline btn-sm" href="tel:+6421906660">021 906 660</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2025/11/Steve.png" width="900" height="500" alt="Steve Wan 留学主管名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Steve Wan<small>留学主管</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+6421908880">021 908 880</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2021/01/Eric-Pan.jpg" width="900" height="500" alt="Eric Pan 咨询顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Eric Pan<small>咨询顾问</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+64212345843">021 2345843</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2022/06/Lisa-Ren.jpg" width="900" height="500" alt="Lisa Ren 留学顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Lisa Ren<small>留学顾问</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+64211236756">021 123 6756</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/12/Gavin.jpg" width="900" height="500" alt="Gavin Gao 留学顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Gavin Gao<small>留学顾问</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+64221216566">022 121 6566</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/IMG_6197.jpg" width="900" height="500" alt="Yudita Wang 留学顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Yudita Wang<small>留学顾问</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+64212820925">021 2820 925</a>
+        </div>
+      </article>
+      <article class="member">
+        <figure><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/IMG_6198.jpg" width="900" height="500" alt="Kris Zheng 留学顾问名片，含照片、微信二维码与手机号" loading="lazy"></figure>
+        <div class="member-info">
+          <div><h3>Kris Zheng<small>留学顾问</small></h3></div>
+          <a class="btn btn-outline btn-sm" href="tel:+64225978814">022 597 8814</a>
+        </div>
+      </article>
+      <article class="member member-cta">
+        <h3>不知道该找哪位？</h3>
+        <p>直接打办公室电话，或在官网留言，我们会根据你的需求安排合适的顾问。</p>
+        <a class="btn btn-primary" href="tel:+6496006116"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="num">09 600 6116</span></a>
+      </article>
+    </div>
+    <p class="team-note">在新西兰境外拨打手机号，请将开头的 0 换成 +64。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="faq-side">
+      <span class="kicker">FAQ</span>
+      <h2 class="t">下决定前，<em>你可能还在担心</em></h2>
+      <div class="box">
+        <p>你的问题不在这里？一对一说清楚最快。</p>
+        <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/">微信免费咨询</a>
+        <a class="btn btn-outline" href="tel:+6496006116" style="width:100%;margin-top:10px">致电 09 600 6116</a>
+      </div>
+    </div>
+
+    <div>
+      <details open>
+        <summary>咨询要收费吗？</summary>
+        <div class="ans"><p>首次沟通可以通过官网的「微信免费咨询」入口预约。正式办理的服务内容和费用，会在了解你的情况后由顾问当面说明，我们不在网页上报统一价。</p></div>
+      </details>
+      <details>
+        <summary>你们是正规机构吗？我怎么核实？</summary>
+        <div class="ans"><p>晴朗拥有新西兰移民局 IAA 持牌移民顾问：Yan(Ruth) Zhou（201700242）、Yifei Pan（202100688）、He He (Michael)（202301070），牌照可在 <a href="https://www.iaa.govt.nz" rel="noopener">www.iaa.govt.nz</a> 查询。我们也是新西兰教育局认证的留学机构（ENZ Recognised Agency），办公室位于 Level 8, 120 Albert Street, Auckland CBD。</p></div>
+      </details>
+      <details>
+        <summary>我还在国内，有时差，沟通方便吗？</summary>
+        <div class="ans"><p>方便。团队会跨时区配合仍在国内的客户，全程中文沟通。办公室接听时间为新西兰时间周一至周五 10AM–6PM，也可以先在官网留言或扫码添加顾问微信。</p></div>
+      </details>
+      <details>
+        <summary>你们能保证签证或录取一定成功吗？</summary>
+        <div class="ans"><p>不能，也不应该有人向你保证。签证和移民申请由新西兰移民局审理，录取由学校决定。我们能做的是：由 IAA 持牌顾问根据你的真实情况评估，帮你把材料和方案做扎实。</p></div>
+      </details>
+      <details>
+        <summary>英语不太好，能来新西兰读书吗？</summary>
+        <div class="ans"><p>官网指南提到，几乎每位新到的国际学生都从语言课开始。语言课读多少周、要不要搭配有条件录取，取决于你目前的英语水平和目标课程，咨询时顾问会帮你具体规划。</p></div>
+      </details>
+      <details>
+        <summary>孩子多大适合来读书？怎么选学校？</summary>
+        <div class="ans"><p>新西兰高中为 Year 9–13，约 13 岁入读；中小学阶段也有对应的入读安排。具体从哪个阶段开始、选哪类学校，要结合孩子的年龄、英语和家庭规划，建议预约一对一评估。</p></div>
+      </details>
+      <details>
+        <summary>我适合哪种移民类别？</summary>
+        <div class="ans"><p>晴朗办理 AEWV、配偶类、技术移民（绿名单，6 分制）、父母团聚、100 万父母投资移民、500 / 1000 万 AIP 投资移民等类别，也处理疑难签证特批。具体适合哪一类，需要由 IAA 持牌顾问了解你的情况后评估，网页上无法给出个人建议。</p></div>
+      </details>
+      <details>
+        <summary>政策变了，原来的计划还能用吗？</summary>
+        <div class="ans"><p>政策更新时，我们会在官网<a href="https://www.inspireedu.co.nz/blog/">最新资讯</a>发布解读，例如 2026 技术移民新政、学生签证新规、毕业生工签更新等。政策变化对你个人有什么影响，请直接向顾问确认。</p></div>
+      </details>
+      <details>
+        <summary>到了新西兰之后，还能找你们吗？</summary>
+        <div class="ans"><p>可以。抵达新西兰后团队随时待命；具体案子办完以后，我们也会继续关照，“作为您忠实的朋友”。</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="contact">
+  <div class="wrap final-grid">
+    <div>
+      <h2>先免费聊一次，<br><span>再决定下一步怎么走。</span></h2>
+      <p class="lead">说说你的情况就行，不用先准备好所有材料。漂洋过海，晴朗相伴。</p>
+      <div class="final-cta">
+        <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/"><svg aria-hidden="true"><use href="#i-chat"/></svg>微信免费咨询</a>
+        <a class="btn btn-ghost" href="tel:+6496006116"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="num">+64 9 600 6116</span></a>
+      </div>
+      <div class="final-info">
+        <div class="info-item"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>办公时间</b>新西兰时间 周一至周五 10AM–6PM（周末休息）</div></div>
+        <div class="info-item"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>办公室</b><span class="num">Level 8, 120 Albert Street, Auckland CBD 1010</span></div></div>
+        <div class="info-item"><svg aria-hidden="true"><use href="#i-form"/></svg><div><b>官网留言</b>填写名字、邮箱、主题和留言即可</div></div>
+        <div class="info-item"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><b>持牌服务</b>移民与签证事务由 IAA 持牌顾问负责</div></div>
+      </div>
+    </div>
+    <aside class="qr-card">
+      <img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/WechatIMG44.jpg" width="344" height="344" alt="晴朗留学移民微信公众号二维码" loading="lazy">
+      <h3>扫码关注晴朗微信公众号</h3>
+      <p>及时收到留学和移民政策更新</p>
+      <a href="https://mp.weixin.qq.com/s/couwgzr5KbN5ryMqdm7vgA" rel="noopener">查看成功案例（微信文章）→</a>
+    </aside>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <div class="brand-name">晴朗留学移民</div>
+        <div>Inspire Education and Immigration</div>
+        <div class="slogan">漂洋过海 晴朗相伴</div>
+        <p style="margin-top:10px">Level 8, 120 Albert Street, Auckland CBD, Auckland 1010, New Zealand</p>
+        <p><a href="tel:+6496006116" class="num">+64 9 600 6116</a></p>
+      </div>
+      <div>
+        <h4>留学新西兰</h4>
+        <ul>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/language-school/">语言学校</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/primary-and-secondary-schools/">中小学</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/high-school/">高中</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/foundation-university-train/">预科 / 大学直通车</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/private-colleges/">私立院校</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-institute-of-technology/">国立理工学院</a></li>
+          <li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-university/">国立大学</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>移民新西兰</h4>
+        <ul>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/skilled-migration-smc/">技术移民（SMC）</a></li>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/immigration-wtr/">工作移民（WTR）</a></li>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/spouses-sponsored-migration/">配偶担保移民</a></li>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/parents-retired-migrants/">父母退休移民</a></li>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/business-immigration/">创业移民</a></li>
+          <li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/investment-immigration/">投资移民</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul>
+          <li><a href="https://www.inspireedu.co.nz/about-us/">关于晴朗</a></li>
+          <li><a href="https://www.inspireedu.co.nz/project-document/">留学移民项目</a></li>
+          <li><a href="https://www.inspireedu.co.nz/blog/">最新资讯</a></li>
+          <li><a href="https://mp.weixin.qq.com/s/couwgzr5KbN5ryMqdm7vgA" rel="noopener">成功案例</a></li>
+          <li><a href="https://www.inspireedu.co.nz/contact/">微信免费咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-legal">
+      <p>Inspire Education And Immigration Ltd · 新西兰移民局 IAA 持牌中介：Yan(Ruth) Zhou 201700242、Yifei Pan 202100688、He He (Michael) 202301070 · 新西兰教育局认证留学机构（ENZ Recognised Agency）。持牌移民顾问受 IAA（<a href="https://www.iaa.govt.nz" rel="noopener">www.iaa.govt.nz</a>）监管。</p>
+      <p>本页内容仅作服务介绍，不构成个人移民、签证或法律建议，也不对任何申请结果作出保证。签证与移民结果由新西兰移民局决定，具体请咨询晴朗 IAA 持牌移民顾问。</p>
+      <span class="concept">概念重设计预览 · Redesign concept</span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY CTA BAR -->
+<div class="stickybar" id="stickybar" role="region" aria-label="快速咨询">
+  <div class="wrap">
+    <div class="txt">
+      <b>免费一对一评估：留学 · 签证 · 移民</b>
+      <small>IAA 持牌顾问 · ENZ 认证 · 新西兰时间 周一至周五 10AM–6PM</small>
+    </div>
+    <a class="btn btn-ghost" href="tel:+6496006116"><svg aria-hidden="true"><use href="#i-phone"/></svg>电话</a>
+    <a class="btn btn-primary" href="https://www.inspireedu.co.nz/contact/"><svg aria-hidden="true"><use href="#i-chat"/></svg>微信免费咨询</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var bar = document.getElementById('stickybar');
+  var hero = document.getElementById('top');
+  if (bar) {
+    if (hero && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        bar.classList.toggle('show', !entries[0].isIntersecting);
+      }, { threshold: 0 });
+      io.observe(hero);
+    } else {
+      bar.classList.add('show');
+    }
+  }
+  var items = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  items.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (d.open) {
+        items.forEach(function (o) { if (o !== d) { o.open = false; } });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
