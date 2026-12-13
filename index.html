@@ -7,7 +7,8 @@
 <title>晴朗留学移民 Inspire Education and Immigration · 奥克兰留学与移民咨询</title>
 <meta name="description" content="晴朗留学移民 Inspire Education and Immigration：奥克兰留学与移民咨询机构，2016 年创立。IAA 持牌移民顾问，ENZ Recognised Agency。漂洋过海，晴朗相伴。">
 <meta name="theme-color" content="#0e1b2e">
-<link rel="icon" href="https://www.inspireedu.co.nz/wp-content/uploads/2019/01/logo150.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" as="image" href="assets/hero-auckland.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
@@ -391,6 +392,137 @@ html{scroll-behavior:auto}
 .js .reveal{opacity:1;transform:none}
 .hmedia img{transform:none}
 }
+
+/* === 2026-12-14 Flagship Homepage Refinement === */
+:root{--paper:#f7f4ef;--paper2:#eee8df;--card:#ffffff;--ink:#0d1a2d;--ink2:#334157;--muted:#687386;--line:rgba(13,26,45,.11);--lineL:rgba(235,230,220,.16);--sun:#df922f;--sunh:#c97e1f;--radius:16px}
+.wrap{width:min(1220px,100% - 48px)}
+.h2{font-size:clamp(30px,4.2vw,54px);line-height:1.16;letter-spacing:-.015em}
+.lead{font-size:clamp(16px,1.25vw,18px);line-height:1.82;margin:0 0 22px}
+.btn-sun{background:var(--sun);color:#0b1524;font-weight:600;box-shadow:0 12px 30px -12px rgba(223,146,47,.65)}
+.btn-sun:hover{background:#f0a846;color:#0b1524;transform:translateY(-1px)}
+.nav.scrolled{background:rgba(247,244,239,.92);box-shadow:0 1px 0 var(--line),0 8px 24px -18px rgba(13,26,45,.18)}
+
+/* Luminous, high-impact Hero */
+.hero{min-height:100svh;align-items:flex-end}
+.hmedia img{filter:contrast(1.05) saturate(1.08) brightness(.94);object-position:58% 42%}
+.hmedia::after{background:linear-gradient(180deg,rgba(9,19,34,.72) 0%,rgba(9,19,34,.26) 34%,rgba(9,19,34,.76) 72%,rgba(9,19,34,.94) 100%),linear-gradient(100deg,rgba(9,19,34,.62) 0%,rgba(9,19,34,.18) 55%,rgba(9,19,34,.36) 100%)}
+.hin{padding:112px 0 0;width:min(1220px,100% - 48px)}
+.hbadge{display:inline-flex;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:rgba(255,255,255,.92);font-size:11.5px;margin-bottom:20px}
+.hbadge::before{width:16px;background:var(--sun)}
+.htitle{font-size:clamp(46px,7.8vw,116px);line-height:1.06;margin:0 0 clamp(18px,2.6vw,30px);text-shadow:0 14px 40px rgba(5,12,24,.35)}
+.htitle .l:nth-child(2)>span{padding-left:clamp(0px,6vw,96px)}
+.hrow{gap:20px 48px;padding-bottom:clamp(22px,3vw,34px)}
+.hlede{font-size:clamp(15px,1.25vw,17px);line-height:1.75;color:rgba(244,247,252,.9)}
+
+/* Prominent Dual Main Entry Cards in Hero */
+.hdoors{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 clamp(22px,2.8vw,32px)}
+.hdoor{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 24px;border-radius:var(--radius);background:rgba(13,26,45,.58);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;transition:transform .35s var(--ease),background-color .3s,border-color .3s,box-shadow .35s}
+.hdoor:hover{transform:translateY(-3px);background:rgba(16,33,58,.76);border-color:rgba(223,146,47,.72);box-shadow:0 20px 44px -22px rgba(0,0,0,.6)}
+.hdoor-imm{border-color:rgba(127,178,181,.36)}
+.hdoor-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hdoor-k{font:600 11px/1.2 Inter,sans-serif;letter-spacing:.16em;color:rgba(255,255,255,.66)}
+.hdoor-tag{font-size:11px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(223,146,47,.18);border:1px solid rgba(223,146,47,.42);color:#ffd599;white-space:nowrap}
+.hdoor-imm .hdoor-tag{background:rgba(127,178,181,.18);border-color:rgba(127,178,181,.48);color:#b9ecee}
+.hdoor h2{font-family:var(--serif);font-size:clamp(22px,2.1vw,28px);font-weight:600;margin:2px 0 0;line-height:1.25}
+.hdoor p{margin:0;font-size:13.5px;line-height:1.55;color:rgba(235,241,248,.82)}
+.hdoor-go{margin-top:4px;font-size:13.5px;font-weight:600;color:#ffd599;display:inline-flex;align-items:center;gap:6px}
+.hdoor-imm .hdoor-go{color:#9ee3e6}
+.hdoor .arr{display:inline-block;transition:transform .35s var(--ease)}
+.hdoor:hover .arr{transform:translateX(5px)}
+
+.hmeta{border-top:1px solid rgba(255,255,255,.18)}
+.hmeta div{padding:14px 16px 18px 0}
+.hmeta div+div{padding-left:16px}
+.hmeta dt{font-size:10.5px;letter-spacing:.12em;margin-bottom:3px}
+.hmeta dd{font-size:14px}
+
+/* Tighter editorial rhythm & crisp true-color photography */
+.sec{padding:clamp(60px,7vw,104px) 0}
+.shead{margin-bottom:clamp(30px,4vw,52px);gap:14px 40px}
+.shead p.sub{margin:14px 0 0;font-size:15.5px}
+.agrid{gap:clamp(28px,4.5vw,68px);margin-bottom:clamp(36px,4.5vw,56px)}
+.quote{font-size:clamp(19px,1.8vw,24px);margin:6px 0 22px}
+.xlist{margin:0 0 22px}
+.xlist li{padding:11px 0;font-size:15px}
+.band{width:min(1220px,100% - 48px);margin:0 auto}
+.band .duo{aspect-ratio:21/8;border-radius:var(--radius);border:1px solid var(--line)}
+.band figcaption{width:100%;margin:10px 0 0}
+.promise{margin-top:clamp(36px,4.5vw,56px);gap:16px;border-top:0}
+.promise div,.promise div+div{padding:22px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:0 8px 24px -20px rgba(13,26,45,.22)}
+.promise h3{font-size:19px;margin:6px 0}
+
+/* Replace always-grey muddy duotone with crisp natural color */
+.duo{border-radius:var(--radius);border:1px solid var(--line);background:#102036}
+.duo img{filter:contrast(1.03) saturate(1.04);mix-blend-mode:normal;opacity:1;transition:transform .85s var(--ease)}
+.duo::after{background:linear-gradient(180deg,rgba(13,26,45,0) 60%,rgba(13,26,45,.18) 100%);mix-blend-mode:normal;opacity:1}
+.duo:hover img,a:hover .duo img{filter:contrast(1.05) saturate(1.08);transform:scale(1.035)}
+.thumbs .duo{border-radius:10px}
+
+/* Refined cards & surfaces across sections */
+.panels{padding-top:clamp(28px,3.8vw,44px)}
+.sp h3,.ip h3{font-size:clamp(26px,3vw,38px);margin:8px 0 14px}
+.chips li{background:var(--card);border-color:var(--line)}
+.creds{margin-top:clamp(44px,5.5vw,72px)}
+#finder-result{border-radius:var(--radius);box-shadow:0 16px 40px -28px rgba(13,26,45,.25);min-height:400px}
+.fr-jump{border-radius:12px}
+.fr-c img{border-radius:10px}
+.tgrid{gap:clamp(14px,2vw,24px)}
+.frame{border-radius:var(--radius);padding:10px;box-shadow:0 6px 20px -16px rgba(13,26,45,.18)}
+.frame img{border-radius:10px}
+.tnote{margin-top:clamp(28px,3.8vw,44px)}
+.nfeat .duo{aspect-ratio:16/8.5}
+.nlist a{padding:18px 0}
+.faq-q{padding:20px 0;font-size:clamp(17px,1.5vw,19.5px)}
+.big{font-size:clamp(38px,5.8vw,82px);margin:0 0 22px}
+.qrcard{border-radius:var(--radius);box-shadow:0 16px 40px -28px rgba(13,26,45,.22)}
+.mbox{border-radius:20px}
+.mcard{border-radius:12px}
+.mgen figure{border-radius:12px}
+
+/* Mobile floating bottom bar */
+.mbar{display:none}
+@media(max-width:900px){
+  body{padding-bottom:74px}
+  .hdoors{gap:10px}
+  .hdoor{padding:16px 16px}
+  .hdoor h2{font-size:19px}
+  .hdoor p{font-size:12.5px}
+  .promise{grid-template-columns:1fr 1fr;gap:12px}
+  .mbar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:48;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px;padding:8px;border-radius:999px;background:rgba(13,26,45,.90);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 14px 34px -10px rgba(5,12,24,.55);transform:translateY(120%);opacity:0;pointer-events:none;transition:transform .35s var(--ease),opacity .3s}
+  .mbar.show{transform:none;opacity:1;pointer-events:auto}
+  .mbar a,.mbar button{min-height:42px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:rgba(255,255,255,.92);white-space:nowrap}
+  .mbar a{background:rgba(255,255,255,.08)}
+  .mbar .mbar-cta{background:var(--sun);color:#0b1524;font-weight:700}
+  body.lock .mbar{opacity:0;pointer-events:none}
+}
+@media(max-width:600px){
+  .wrap,.hin,.band{width:calc(100% - 32px)}
+  .hin{padding-top:86px}
+  .hbadge{font-size:9.5px;padding:5px 11px;margin-bottom:14px;letter-spacing:.06em;white-space:nowrap;max-width:100%}
+  .htitle{font-size:clamp(38px,11vw,50px);margin-bottom:14px}
+  .htitle .l:nth-child(2)>span{padding-left:.45em}
+  .hrow{gap:14px;padding-bottom:16px}
+  .hlede{font-size:14px;line-height:1.62}
+  .hbtns{gap:8px}
+  .hbtns .btn{min-height:46px;padding:0 16px;font-size:14px}
+  .hdoors{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+  .hdoor{padding:13px 12px;gap:5px;border-radius:14px}
+  .hdoor-top{flex-direction:column;align-items:flex-start;gap:4px}
+  .hdoor-k{font-size:9.5px;letter-spacing:.1em}
+  .hdoor-tag{font-size:10px;padding:2px 7px}
+  .hdoor h2{font-size:17px}
+  .hdoor p{display:none}
+  .hdoor-go{font-size:12px;margin-top:2px}
+  .hmeta div{padding:10px 8px 12px 0}
+  .hmeta div+div{padding-left:10px}
+  .hmeta dt{font-size:9.5px}
+  .hmeta dd{font-size:12.5px;line-height:1.35}
+  .promise{grid-template-columns:1fr;gap:10px}
+  .promise div,.promise div+div{padding:16px}
+  .band .duo{aspect-ratio:16/9}
+  .tgrid{gap:14px}
+}
+
 </style>
 </head>
 <body>
@@ -399,7 +531,7 @@ html{scroll-behavior:auto}
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="晴朗留学移民 返回顶部">
-      <img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/01/logo150.png" width="150" height="150" alt="晴朗留学移民标志">
+      <img src="assets/logo.png" width="150" height="150" alt="晴朗留学移民标志">
       <span><b>晴朗留学移民</b><small>Inspire Education &amp; Immigration</small></span>
     </a>
     <nav class="links" aria-label="主导航">
@@ -413,7 +545,7 @@ html{scroll-behavior:auto}
 <div id="drawer-overlay" aria-hidden="true"></div>
 <aside id="drawer" aria-label="移动端菜单" aria-hidden="true" inert>
   <div class="dtop">
-    <span class="brand"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/01/logo150.png" width="150" height="150" alt="" loading="lazy"><span><b>晴朗留学移民</b><small>Inspire Education</small></span></span>
+    <span class="brand"><img src="assets/logo.png" width="150" height="150" alt="" loading="lazy" decoding="async"><span><b>晴朗留学移民</b><small>Inspire Education</small></span></span>
     <button class="xbtn" type="button" data-drawer-close aria-label="关闭菜单"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.5"/></svg></button>
   </div>
   <ul class="dlinks">
@@ -432,22 +564,36 @@ html{scroll-behavior:auto}
 
 <main>
 <section class="hero" id="top">
-  <div class="hmedia"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/IMG_9306.jpg" width="1920" height="692" alt="从公园眺望奥克兰城市天际线与天空塔" fetchpriority="high"></div>
+  <div class="hmedia"><img src="assets/hero-auckland.jpg" width="1800" height="648" alt="从公园眺望奥克兰城市天际线与天空塔" fetchpriority="high" decoding="sync"></div>
   <div class="hin">
-    <p class="eye">Inspire Education and Immigration · Auckland</p>
+    <p class="eye hbadge">Inspire Education &amp; Immigration · Auckland CBD</p>
     <h1 class="htitle"><span class="l"><span>漂洋过海</span></span><span class="l"><span>晴朗相伴<i class="sun" aria-hidden="true"></i></span></span></h1>
     <div class="hrow">
-      <p class="hlede">晴朗留学移民，位于奥克兰 CBD 的留学与移民咨询团队。国际教育咨询、各类新西兰签证及移民办理、投资咨询和创业指导——从一对一咨询评估开始，为每个家庭量身定制方案。</p>
+      <p class="hlede">自 2016 年扎根奥克兰 CBD，专注新西兰国际教育咨询与持牌签证移民服务——从一对一评估出发，为每个家庭制定清晰可落地的方案。</p>
       <div class="hbtns">
-        <button class="btn btn-light mag" type="button" data-open-consult>微信免费咨询 <span class="arr">→</span></button>
-        <a class="btn btn-ghost mag" href="#finder">两步找到你的路径</a>
+        <button class="btn btn-sun mag" type="button" data-open-consult>微信免费咨询 <span class="arr">→</span></button>
+        <a class="btn btn-ghost mag" href="#finder">两步路径测评</a>
       </div>
     </div>
+    <div class="hdoors" aria-label="核心服务主入口">
+      <a class="hdoor" href="#study">
+        <div class="hdoor-top"><span class="hdoor-k">01 · STUDY IN NZ</span><span class="hdoor-tag">ENZ 认证机构</span></div>
+        <h2>留学新西兰</h2>
+        <p>语言学校 · 中小学 · 高中 · 预科 · 职业院校 · 新西兰八大本硕</p>
+        <span class="hdoor-go">查看留学方案 <span class="arr">→</span></span>
+      </a>
+      <a class="hdoor hdoor-imm" href="#immigration">
+        <div class="hdoor-top"><span class="hdoor-k">02 · VISA &amp; IMMIGRATION</span><span class="hdoor-tag">3 位 IAA 持牌顾问</span></div>
+        <h2>签证与移民</h2>
+        <p>6 分制技术移民 · AEWV 工签 · 配偶团聚 · 父母移民 · 创业与 AIP 投资</p>
+        <span class="hdoor-go">了解签证移民 <span class="arr">→</span></span>
+      </a>
+    </div>
     <dl class="hmeta">
-      <div><dt>Est.</dt><dd>2016 年创立</dd></div>
-      <div><dt>IAA Licensed</dt><dd>3 位持牌移民顾问</dd></div>
-      <div><dt>Recognised</dt><dd>ENZ Recognised Agency</dd></div>
-      <div><dt>Office</dt><dd>Level 8, 120 Albert St</dd></div>
+      <div><dt>创立时间</dt><dd>2016 年 · 奥克兰</dd></div>
+      <div><dt>持牌监管</dt><dd>3 位 IAA 持牌移民顾问</dd></div>
+      <div><dt>官方认证</dt><dd>ENZ 认证留学机构</dd></div>
+      <div><dt>CBD 办公室</dt><dd>Level 8, 120 Albert St</dd></div>
     </dl>
   </div>
 </section>
@@ -473,7 +619,7 @@ html{scroll-behavior:auto}
     </div>
   </div>
   <figure class="band reveal">
-    <span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/IMG_2164.jpg" width="1920" height="692" alt="阳光下奥克兰山丘上的大树剪影，草地上有家庭在休憩" loading="lazy"></span>
+    <span class="duo"><img src="assets/banner-park.jpg" width="1920" height="692" alt="阳光下奥克兰山丘上的大树剪影，草地上有家庭在休憩" loading="lazy" decoding="async"></span>
     <figcaption><span>Auckland, New Zealand</span><span>漂洋过海 · 晴朗相伴</span></figcaption>
   </figure>
   <div class="wrap">
@@ -518,7 +664,7 @@ html{scroll-behavior:auto}
           <dl class="facts"><div><dt>签证最短学习期</dt><dd>至少 12 周</dd></div><div><dt>英语基础较好</dt><dd>可申请 20 周 + 有条件录取</dd></div><div><dt>英语基础较弱</dt><dd>建议不超过 40 周</dd></div><div><dt>示例院校</dt><dd>NZLC · AEA</dd></div></dl>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/language-school/" target="_blank" rel="noopener">查看语言学校指南 <span class="arr">→</span></a><button class="ulink" type="button" data-open-consult>微信免费咨询</button></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/English-Courses-in-New-Zealand.jpg" width="1024" height="574" alt="新西兰英语课程课堂场景" loading="lazy"></span><figcaption><span>English Courses in New Zealand</span><span>01 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-lang.jpg" width="1024" height="574" alt="新西兰英语课程课堂场景" loading="lazy" decoding="async"></span><figcaption><span>English Courses in New Zealand</span><span>01 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-k12" aria-labelledby="st-k12" data-study-panel="k12" tabindex="0">
@@ -531,7 +677,7 @@ html{scroll-behavior:auto}
           <dl class="facts"><div><dt>后续衔接</dt><dd>Year 9 起进入高中阶段</dd></div><div><dt>项目资料</dt><dd>国际中小学留学项目</dd></div></dl>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/primary-and-secondary-schools/" target="_blank" rel="noopener">查看中小学页面 <span class="arr">→</span></a><a class="ulink" href="https://www.inspireedu.co.nz/project-document/" target="_blank" rel="noopener">留学移民项目资料</a></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/IMG_9565.jpg" width="1920" height="692" alt="奥克兰绿色公园与港湾，蓝天白云" loading="lazy"></span><figcaption><span>Auckland parkland</span><span>02 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-k12.jpg" width="1920" height="692" alt="奥克兰绿色公园与港湾，蓝天白云" loading="lazy" decoding="async"></span><figcaption><span>Auckland parkland</span><span>02 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-high" aria-labelledby="st-high" data-study-panel="high" tabindex="0">
@@ -544,7 +690,7 @@ html{scroll-behavior:auto}
           <ul class="chips"><li>Western Springs College</li><li>Long Bay College</li><li>Westlake Boys' High School</li><li>Westlake Girls' High School</li></ul>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/high-school/" target="_blank" rel="noopener">查看高中页面 <span class="arr">→</span></a></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/college.jpg" width="578" height="383" alt="新西兰中学校园" loading="lazy"></span><figcaption><span>Secondary school campus</span><span>03 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-high.jpg" width="578" height="383" alt="新西兰中学校园" loading="lazy" decoding="async"></span><figcaption><span>Secondary school campus</span><span>03 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-found" aria-labelledby="st-found" data-study-panel="found" tabindex="0">
@@ -557,7 +703,7 @@ html{scroll-behavior:auto}
           <dl class="facts"><div><dt>衔接方向</dt><dd>国立大学本科（含绿名单本科）</dd></div><div><dt>语言准备</dt><dd>通用英语 / 雅思课程</dd></div></dl>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/foundation-university-train/" target="_blank" rel="noopener">查看预科页面 <span class="arr">→</span></a></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/Victoria_UofWelligntonBuilding.jpg" width="1600" height="900" alt="惠灵顿维多利亚大学建筑" loading="lazy"></span><figcaption><span>Victoria University of Wellington</span><span>04 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-found.jpg" width="1600" height="900" alt="惠灵顿维多利亚大学建筑" loading="lazy" decoding="async"></span><figcaption><span>Victoria University of Wellington</span><span>04 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-pte" aria-labelledby="st-pte" data-study-panel="pte" tabindex="0">
@@ -570,7 +716,7 @@ html{scroll-behavior:auto}
           <dl class="facts"><div><dt>项目资料</dt><dd>国际职业院校留学移民项目</dd></div><div><dt>语言课程参考</dt><dd>中大型私立 $330–390 / 周</dd></div></dl>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/private-colleges/" target="_blank" rel="noopener">查看私立院校页面 <span class="arr">→</span></a><a class="ulink" href="https://www.inspireedu.co.nz/project-document/" target="_blank" rel="noopener">项目资料</a></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/IMG_2039.jpg" width="1920" height="692" alt="奥克兰 CBD 夜景航拍" loading="lazy"></span><figcaption><span>Auckland CBD at night</span><span>05 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-pte.jpg" width="1920" height="692" alt="奥克兰 CBD 夜景航拍" loading="lazy" decoding="async"></span><figcaption><span>Auckland CBD at night</span><span>05 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-itp" aria-labelledby="st-itp" data-study-panel="itp" tabindex="0">
@@ -583,7 +729,7 @@ html{scroll-behavior:auto}
           <dl class="facts"><div><dt>项目资料</dt><dd>国际职业院校留学移民项目</dd></div><div><dt>语言课程参考</dt><dd>国立高等院校 $350–420 / 周</dd></div></dl>
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-institute-of-technology/" target="_blank" rel="noopener">查看理工学院页面 <span class="arr">→</span></a></div>
         </div>
-        <figure class="fig"><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/IMG_4984.jpg" width="1920" height="692" alt="黄昏时豪拉基湾上空的彩虹" loading="lazy"></span><figcaption><span>Hauraki Gulf at dusk</span><span>06 / 07</span></figcaption></figure>
+        <figure class="fig"><span class="duo"><img src="assets/study-itp.jpg" width="1920" height="692" alt="黄昏时豪拉基湾上空的彩虹" loading="lazy" decoding="async"></span><figcaption><span>Hauraki Gulf at dusk</span><span>06 / 07</span></figcaption></figure>
       </div>
 
       <div class="tabpanel sp" role="tabpanel" id="sp-uni" aria-labelledby="st-uni" data-study-panel="uni" tabindex="0">
@@ -600,12 +746,12 @@ html{scroll-behavior:auto}
           <div class="acts"><a class="btn btn-line btn-sm" href="https://www.inspireedu.co.nz/studying-in-new-zealand/national-university/" target="_blank" rel="noopener">查看国立大学页面 <span class="arr">→</span></a></div>
         </div>
         <div>
-          <figure class="fig"><span class="duo" style="aspect-ratio:16/11"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/university-of-auckland.jpg" width="1680" height="945" alt="奥克兰大学校园建筑" loading="lazy"></span><figcaption><span>University of Auckland</span><span>07 / 07</span></figcaption></figure>
+          <figure class="fig"><span class="duo" style="aspect-ratio:16/11"><img src="assets/uni-uoa.jpg" width="1680" height="945" alt="奥克兰大学校园建筑" loading="lazy" decoding="async"></span><figcaption><span>University of Auckland</span><span>07 / 07</span></figcaption></figure>
           <div class="thumbs">
-            <figure><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/Massey-university.jpg" width="920" height="539" alt="梅西大学" loading="lazy"></span><figcaption>Massey</figcaption></figure>
-            <figure><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/aut.jpg" width="1098" height="583" alt="奥克兰理工大学 AUT" loading="lazy"></span><figcaption>AUT</figcaption></figure>
-            <figure><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/University-of-Canterbury-768x411.jpg" width="768" height="411" alt="坎特伯雷大学" loading="lazy"></span><figcaption>Canterbury</figcaption></figure>
-            <figure><span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/University_of_Waikato_9543028536-768x512.jpg" width="768" height="512" alt="怀卡托大学" loading="lazy"></span><figcaption>Waikato</figcaption></figure>
+            <figure><span class="duo"><img src="assets/uni-massey.jpg" width="920" height="539" alt="梅西大学" loading="lazy" decoding="async"></span><figcaption>Massey</figcaption></figure>
+            <figure><span class="duo"><img src="assets/uni-aut.jpg" width="1098" height="583" alt="奥克兰理工大学 AUT" loading="lazy" decoding="async"></span><figcaption>AUT</figcaption></figure>
+            <figure><span class="duo"><img src="assets/uni-canterbury.jpg" width="768" height="411" alt="坎特伯雷大学" loading="lazy" decoding="async"></span><figcaption>Canterbury</figcaption></figure>
+            <figure><span class="duo"><img src="assets/uni-waikato.jpg" width="768" height="512" alt="怀卡托大学" loading="lazy" decoding="async"></span><figcaption>Waikato</figcaption></figure>
           </div>
         </div>
       </div>
@@ -724,13 +870,13 @@ html{scroll-behavior:auto}
       <div><h2 class="h2" id="team-h">七位顾问，<br>一个<em>用心</em>的团队。</h2><p class="sub">团队成员均具有海外高等教育背景。点击名片查看完整信息，扫描名片上的二维码即可添加顾问微信。</p></div>
     </div>
     <div class="tgrid">
-      <button class="tc reveal" type="button" data-consultant="ruth" aria-label="查看 Ruth Zhou（移民顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2022/06/Ruth-Zhou.jpg" width="900" height="500" alt="Ruth Zhou 名片" loading="lazy"></span><span class="cap"><span><b>Ruth Zhou</b><em>移民顾问 · IAA 201700242</em></span><i>查看名片 ↗</i></span></button>
-      <button class="tc reveal" style="--d:1" type="button" data-consultant="steve" aria-label="查看 Steve Wan（留学主管）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2025/11/Steve.png" width="900" height="500" alt="Steve Wan 名片" loading="lazy"></span><span class="cap"><span><b>Steve Wan</b><em>留学主管</em></span><i>查看名片 ↗</i></span></button>
-      <button class="tc reveal" type="button" data-consultant="eric" aria-label="查看 Eric Pan（咨询顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2021/01/Eric-Pan.jpg" width="900" height="500" alt="Eric Pan 名片" loading="lazy"></span><span class="cap"><span><b>Eric Pan</b><em>咨询顾问</em></span><i>名片 ↗</i></span></button>
-      <button class="tc reveal" style="--d:1" type="button" data-consultant="lisa" aria-label="查看 Lisa Ren（留学顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2022/06/Lisa-Ren.jpg" width="900" height="500" alt="Lisa Ren 名片" loading="lazy"></span><span class="cap"><span><b>Lisa Ren</b><em>留学顾问</em></span><i>名片 ↗</i></span></button>
-      <button class="tc reveal" style="--d:2" type="button" data-consultant="gavin" aria-label="查看 Gavin Gao（留学顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/12/Gavin.jpg" width="900" height="500" alt="Gavin Gao 名片" loading="lazy"></span><span class="cap"><span><b>Gavin Gao</b><em>留学顾问</em></span><i>名片 ↗</i></span></button>
-      <button class="tc reveal" type="button" data-consultant="yudita" aria-label="查看 Yudita Wang（留学顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/IMG_6197.jpg" width="900" height="500" alt="Yudita Wang 名片" loading="lazy"></span><span class="cap"><span><b>Yudita Wang</b><em>留学顾问</em></span><i>查看名片 ↗</i></span></button>
-      <button class="tc reveal" style="--d:1" type="button" data-consultant="kris" aria-label="查看 Kris Zheng（留学顾问）名片"><span class="frame"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/IMG_6198.jpg" width="900" height="500" alt="Kris Zheng 名片" loading="lazy"></span><span class="cap"><span><b>Kris Zheng</b><em>留学顾问</em></span><i>查看名片 ↗</i></span></button>
+      <button class="tc reveal" type="button" data-consultant="ruth" aria-label="查看 Ruth Zhou（移民顾问）名片"><span class="frame"><img src="assets/team-ruth.jpg" width="900" height="500" alt="Ruth Zhou 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Ruth Zhou</b><em>移民顾问 · IAA 201700242</em></span><i>查看名片 ↗</i></span></button>
+      <button class="tc reveal" style="--d:1" type="button" data-consultant="steve" aria-label="查看 Steve Wan（留学主管）名片"><span class="frame"><img src="assets/team-steve.png" width="900" height="500" alt="Steve Wan 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Steve Wan</b><em>留学主管</em></span><i>查看名片 ↗</i></span></button>
+      <button class="tc reveal" type="button" data-consultant="eric" aria-label="查看 Eric Pan（咨询顾问）名片"><span class="frame"><img src="assets/team-eric.jpg" width="900" height="500" alt="Eric Pan 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Eric Pan</b><em>咨询顾问</em></span><i>名片 ↗</i></span></button>
+      <button class="tc reveal" style="--d:1" type="button" data-consultant="lisa" aria-label="查看 Lisa Ren（留学顾问）名片"><span class="frame"><img src="assets/team-lisa.jpg" width="900" height="500" alt="Lisa Ren 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Lisa Ren</b><em>留学顾问</em></span><i>名片 ↗</i></span></button>
+      <button class="tc reveal" style="--d:2" type="button" data-consultant="gavin" aria-label="查看 Gavin Gao（留学顾问）名片"><span class="frame"><img src="assets/team-gavin.jpg" width="900" height="500" alt="Gavin Gao 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Gavin Gao</b><em>留学顾问</em></span><i>名片 ↗</i></span></button>
+      <button class="tc reveal" type="button" data-consultant="yudita" aria-label="查看 Yudita Wang（留学顾问）名片"><span class="frame"><img src="assets/team-yudita.jpg" width="900" height="500" alt="Yudita Wang 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Yudita Wang</b><em>留学顾问</em></span><i>查看名片 ↗</i></span></button>
+      <button class="tc reveal" style="--d:1" type="button" data-consultant="kris" aria-label="查看 Kris Zheng（留学顾问）名片"><span class="frame"><img src="assets/team-kris.jpg" width="900" height="500" alt="Kris Zheng 名片" loading="lazy" decoding="async"></span><span class="cap"><span><b>Kris Zheng</b><em>留学顾问</em></span><i>查看名片 ↗</i></span></button>
     </div>
     <div class="tnote"><p>不确定联系哪位顾问？先关注晴朗公众号，我们为你安排。</p><button class="btn btn-primary mag" type="button" data-open-consult>微信免费咨询 <span class="arr">→</span></button></div>
   </div>
@@ -745,7 +891,7 @@ html{scroll-behavior:auto}
     <div class="news">
       <article class="nfeat reveal">
         <a href="https://www.inspireedu.co.nz/new-regulations-on-student-visas-for-new-zealand/" target="_blank" rel="noopener">
-          <span class="duo"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2026/10/0-2fffcd07.jpg" width="1280" height="544" alt="新西兰学生签证新规文章配图" loading="lazy"></span>
+          <span class="duo"><img src="assets/news-visa.jpg" width="1280" height="544" alt="新西兰学生签证新规文章配图" loading="lazy" decoding="async"></span>
           <p class="tagline">学生签证</p>
           <h3>新西兰学生签证新规 | 研究型硕士工作限每周 25 小时，毕业后缓冲期延长至 2 个月</h3>
           <span class="ulink">阅读全文 →</span>
@@ -798,7 +944,7 @@ html{scroll-behavior:auto}
       </dl>
     </div>
     <div class="qrcard reveal">
-      <img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/02/WechatIMG44.jpg" width="344" height="344" alt="晴朗留学移民微信公众号二维码" loading="lazy">
+      <img src="assets/wechat-qr.jpg" width="344" height="344" alt="晴朗留学移民微信公众号二维码" decoding="async">
       <div><h3>扫码关注晴朗微信公众号</h3><p>获取最新留学移民资讯，或直接留言咨询。</p><button class="ulink" type="button" data-open-consult>放大二维码 →</button></div>
     </div>
   </div>
@@ -809,7 +955,7 @@ html{scroll-behavior:auto}
   <div class="wrap">
     <div class="fgrid2">
       <div>
-        <span class="brand"><img src="https://www.inspireedu.co.nz/wp-content/uploads/2019/01/logo150.png" width="150" height="150" alt="晴朗留学移民标志" loading="lazy"><span><b>晴朗留学移民</b><small>Inspire Education &amp; Immigration</small></span></span>
+        <span class="brand"><img src="assets/logo.png" width="150" height="150" alt="晴朗留学移民标志" loading="lazy" decoding="async"><span><b>晴朗留学移民</b><small>Inspire Education &amp; Immigration</small></span></span>
         <p style="margin:18px 0 0;max-width:30em">漂洋过海 晴朗相伴。<br>Inspire Education And Immigration Ltd · Level 8, 120 Albert Street, Auckland CBD, Auckland 1010 · +64 9 600 6116</p>
       </div>
       <div><h4>留学 · 移民</h4><ul><li><a href="https://www.inspireedu.co.nz/studying-in-new-zealand/" target="_blank" rel="noopener">留学新西兰</a></li><li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/skilled-migration-smc/" target="_blank" rel="noopener">技术移民（SMC）</a></li><li><a href="https://www.inspireedu.co.nz/new-zealand-immigration/investment-immigration/" target="_blank" rel="noopener">投资移民</a></li><li><a href="https://www.inspireedu.co.nz/project-document/" target="_blank" rel="noopener">留学移民项目</a></li></ul></div>
@@ -821,6 +967,13 @@ html{scroll-behavior:auto}
     </div>
   </div>
 </footer>
+
+
+<nav class="mbar" id="mbar" aria-label="快捷入口">
+  <a href="#study">留学方案</a>
+  <a href="#immigration">签证移民</a>
+  <button type="button" class="mbar-cta" data-open-consult>微信免费咨询</button>
+</nav>
 
 <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" inert>
   <div class="mback" data-close></div>
@@ -845,15 +998,15 @@ if('IntersectionObserver' in window&&!RM){
   rv.forEach(function(el){io.observe(el)});
 }else rv.forEach(function(el){el.classList.add('in')});
 
-var IMG='https://www.inspireedu.co.nz/wp-content/uploads/';
+var IMG='assets/';
 var TEAM={
-  ruth:['Ruth Zhou','移民顾问','021 906 660','2022/06/Ruth-Zhou.jpg','IAA 持牌移民顾问 Yan(Ruth) Zhou · 201700242'],
-  steve:['Steve Wan','留学主管','021 908 880','2025/11/Steve.png',''],
-  eric:['Eric Pan','咨询顾问','021 2345843','2021/01/Eric-Pan.jpg',''],
-  lisa:['Lisa Ren','留学顾问','021 123 6756','2022/06/Lisa-Ren.jpg',''],
-  gavin:['Gavin Gao','留学顾问','022 121 6566','2026/12/Gavin.jpg',''],
-  yudita:['Yudita Wang','留学顾问','021 2820 925','2026/10/IMG_6197.jpg',''],
-  kris:['Kris Zheng','留学顾问','022 597 8814','2026/10/IMG_6198.jpg','']
+  ruth:['Ruth Zhou','移民顾问','021 906 660','team-ruth.jpg','IAA 持牌移民顾问 Yan(Ruth) Zhou · 201700242'],
+  steve:['Steve Wan','留学主管','021 908 880','team-steve.png',''],
+  eric:['Eric Pan','咨询顾问','021 2345843','team-eric.jpg',''],
+  lisa:['Lisa Ren','留学顾问','021 123 6756','team-lisa.jpg',''],
+  gavin:['Gavin Gao','留学顾问','022 121 6566','team-gavin.jpg',''],
+  yudita:['Yudita Wang','留学顾问','021 2820 925','team-yudita.jpg',''],
+  kris:['Kris Zheng','留学顾问','022 597 8814','team-kris.jpg','']
 };
 function tel(t){return '+64'+t.replace(/\s/g,'').slice(1)}
 function telShow(t){return '+64 '+t.slice(1)}
@@ -868,7 +1021,7 @@ function onScroll(){
     ticking=false;
     var y=window.pageYOffset,h=root.scrollHeight-window.innerHeight;
     bar.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';
-    nav.classList.toggle('scrolled',y>40);
+    nav.classList.toggle('scrolled',y>40);var mb2=$('#mbar');if(mb2)mb2.classList.toggle('show',y>window.innerHeight*0.65);
     var cur='',mark=window.innerHeight*0.38;
     secs.forEach(function(s){if(s&&s.getBoundingClientRect().top<=mark)cur=s.id});
     if(window.innerHeight+y>=root.scrollHeight-4)cur='contact';
@@ -951,7 +1104,7 @@ faqs.forEach(function(item){
 /* modal */
 var lastFocus=null;
 var GENERAL='<p class="eye">微信免费咨询 · Free consultation</p>'+
- '<div class="mgen"><figure><img src="'+IMG+'2019/02/WechatIMG44.jpg" width="344" height="344" alt="晴朗留学移民微信公众号二维码"><figcaption>扫码关注晴朗微信公众号</figcaption></figure>'+
+ '<div class="mgen"><figure><img src="'+IMG+'wechat-qr.jpg" width="344" height="344" alt="晴朗留学移民微信公众号二维码"><figcaption>扫码关注晴朗微信公众号</figcaption></figure>'+
  '<div><h3 id="modal-title">与晴朗聊聊你的计划</h3><dl class="mdl">'+
  '<div><dt>办公电话</dt><dd><a class="lnk" href="tel:+6496006116">+64 9 600 6116</a></dd></div>'+
  '<div><dt>营业时间</dt><dd>新西兰时间 周一至周五 10AM–6PM</dd></div>'+
@@ -1032,7 +1185,7 @@ function renderF(){
     '<li><b>'+(visa?'签证 / 移民申请办理':'申请与签证办理')+'</b><span>'+g.apply+'</span></li>'+
     '<li><b>落地后跟进</b><span>'+s4+'</span></li></ol>'+
    '<div class="fr-jump"><span>相关板块：<b>'+g.tn+'</b></span><button class="btn btn-primary btn-sm mag" type="button" data-jump="'+g.sec+':'+g.tab+'">前往该板块 <span class="arr">→</span></button></div>'+
-   '<div class="fr-c"><img src="'+IMG+c[3]+'" width="900" height="500" alt="'+c[0]+' 名片" loading="lazy"><div>'+
+   '<div class="fr-c"><img src="'+IMG+c[3]+'" width="900" height="500" alt="'+c[0]+' 名片" loading="lazy" decoding="async"><div>'+
     '<p class="label" style="margin-bottom:4px">推荐顾问</p><p class="nm">'+c[0]+'</p><p class="rl">'+c[1]+(c[4]?' · '+c[4]:'')+'</p>'+
     '<button class="btn btn-line btn-sm" type="button" data-consultant="'+cid+'">查看名片与微信 <span class="arr">→</span></button>'+alt+'</div></div>'+
    (visa?'<p class="fine">本工具仅为一般信息指引，不构成个人移民建议；具体方案请咨询持牌移民顾问。</p>':'')+
